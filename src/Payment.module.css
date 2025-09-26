@@ -1,0 +1,31 @@
+.paymentContainer {
+  max-width: 400px;
+  margin: 50px auto;
+  background: white;
+  padding: 25px;
+  border-radius: 8px;
+  box-shadow: 0 3px 12px rgba(0,0,0,0.15);
+  text-align: center;
+}
+.payBtn {
+  background: #0077cc;
+  color: white;
+  padding: 12px 25px;
+  border-radius: 8px;
+  font-size: 1.1rem;
+  font-weight: 700;
+  margin-top: 20px;
+}
+.payBtn:hover {
+  background: #005fa3;
+}
+.backBtn {
+  margin-top: 15px;
+  background: #ccc;
+  padding: 10px 20px;
+  border-radius: 6px;
+  font-weight: 600;
+}
+.backBtn:hover {
+  background: #aaa;
+}

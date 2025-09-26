@@ -1,0 +1,39 @@
+.header {
+  background: #004080;
+  color: white;
+  padding: 10px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+.navLink {
+  margin-right: 15px;
+  font-weight: 600;
+  color: #aad4ff;
+}
+.navLink:hover {
+  color: white;
+}
+.navUser {
+  margin-right: 10px;
+  font-weight: 600;
+}
+.logoutBtn {
+  background: #ff6666;
+  padding: 5px 10px;
+  font-weight: 600;
+  color: white;
+}
+.main {
+  padding: 20px;
+  max-width: 900px;
+  margin: 0 auto;
+}
+.footer {
+  text-align: center;
+  padding: 15px;
+  background: #004080;
+  color: white;
+  margin-top: 50px;
+}

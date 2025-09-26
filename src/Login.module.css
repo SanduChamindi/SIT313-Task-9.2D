@@ -1,0 +1,34 @@
+.loginBox {
+  background: white;
+  max-width: 350px;
+  margin: 50px auto;
+  padding: 25px;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+}
+.loginForm {
+  display: flex;
+  flex-direction: column;
+}
+.input {
+  padding: 10px;
+  margin-bottom: 15px;
+  border: 1px solid #bbb;
+  border-radius: 4px;
+  font-size: 1rem;
+}
+.loginBtn {
+  background: #004080;
+  color: white;
+  padding: 10px;
+  font-weight: 700;
+  border-radius: 4px;
+  transition: background-color 0.3s;
+}
+.loginBtn:hover {
+  background: #003366;
+}
+.error {
+  color: #cc0000;
+  margin-bottom: 10px;
+}
